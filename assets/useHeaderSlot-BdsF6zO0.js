@@ -1,0 +1,1 @@
+import{i as e,s as t}from"./createLucideIcon-DXIokell.js";var n=t(e(),1);function r(){let[e,t]=(0,n.useState)(null);return(0,n.useEffect)(()=>(t(document.getElementById(`qt-header-slot`)),()=>t(null)),[]),e}export{r as t};
