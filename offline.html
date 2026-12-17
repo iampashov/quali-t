@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Quali-T · offline</title>
+<style>
+  :root { color-scheme: light dark; --bg: #F3F5F9; --card: #fff; --ink: #16243F; --muted: #66728A; --line: #E3E8F1; --blue: #2E6FF2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #23262B; --card: #202125; --ink: #E8EAED; --muted: #8E949E; --line: #34383E; } }
+  html, body { height: 100%; margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { min-height: 100%; display: grid; place-items: center; padding: 24px; box-sizing: border-box; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px 24px; max-width: 360px; text-align: center; box-shadow: 0 10px 30px rgba(22,36,63,.12); }
+  img { width: 72px; height: 72px; border-radius: 18px; }
+  h1 { font-size: 20px; margin: 16px 0 6px; }
+  p { color: var(--muted); margin: 0 0 18px; }
+  button { background: var(--blue); color: #fff; border: 0; border-radius: 10px; padding: 12px 20px; font: inherit; font-weight: 600; cursor: pointer; }
+</style>
+</head>
+<body><main><div class="card">
+  <img src="icons/icon-192.png" alt="Quali-T" />
+  <h1>You are offline</h1>
+  <p>Quali-T needs a connection to show your projects and tasks. Reconnect and try again.</p>
+  <button onclick="location.reload()">Try again</button>
+</div></main>
+<script>addEventListener('online', () => location.reload())</script>
+</body>
+</html>
