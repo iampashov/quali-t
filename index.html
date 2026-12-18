@@ -11,17 +11,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-BkKP2XO6WOEc3kXOiLr2ZoY83hamalKjPY9xBcbXVuw=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://nkvroctasfvbbliosfob.supabase.co wss://nkvroctasfvbbliosfob.supabase.co https://www.youtube.com https://challenges.cloudflare.com https://photon.komoot.io https://api.open-meteo.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://wa.me; upgrade-insecure-requests" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TJG8UuE4WoC9qnFV4OTx7tNisnCatkaYopxXCVVtbbc=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://nkvroctasfvbbliosfob.supabase.co wss://nkvroctasfvbbliosfob.supabase.co https://www.youtube.com https://challenges.cloudflare.com https://photon.komoot.io https://api.open-meteo.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://wa.me; upgrade-insecure-requests" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Quali-T: tasks, meetings, team and email reminders for project teams." />
     <title>Quali-T</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/quali-t/assets/index-C4He5Xv5.js"></script>
+    <script type="module" crossorigin src="/quali-t/assets/index-BD8rk3ew.js"></script>
     <link rel="modulepreload" crossorigin href="/quali-t/assets/createLucideIcon-1Wddcwu8.js">
-    <link rel="modulepreload" crossorigin href="/quali-t/assets/tb-DbmWK5Er.js">
-    <link rel="stylesheet" crossorigin href="/quali-t/assets/index-D7aCTDlu.css">
+    <link rel="modulepreload" crossorigin href="/quali-t/assets/tb-CpZ5_Fmh.js">
+    <link rel="stylesheet" crossorigin href="/quali-t/assets/index-CfH_gjjf.css">
   </head>
-  <body><div id="root"></div></body>
+  <body><div id="root"></div><script>(function(){var E=[];function add(m){if(E.length<6)E.push(String(m).slice(0,300))}
+window.addEventListener('error',function(e){add((e.message||'error')+(e.filename?' @'+e.filename.split('/').pop()+':'+e.lineno:''))},true);
+window.addEventListener('unhandledrejection',function(e){var r=e.reason;add('Promise: '+(r&&r.message||r))});
+window.__qtDiag=E;
+setTimeout(function(){var r=document.getElementById('root');if(r&&r.childElementCount>0)return;
+var d=document.createElement('div');d.style.cssText='position:fixed;inset:0;overflow:auto;padding:24px 16px;font:14px/1.5 -apple-system,Inter,sans-serif;background:#F6F7FB;color:#16243F;z-index:99999';
+d.innerHTML='<h1 style="font-size:20px;margin:0 0 8px">Quali-T could not start</h1><p style="margin:0 0 12px;color:#4B5563">Please take a screenshot of this screen and send it to the team.</p><pre id="qtd" style="white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:12px;font-size:12px"></pre><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button id="qtr" style="padding:10px 14px;border-radius:10px;border:0;background:#2563EB;color:#fff;font-weight:600">Reload</button><button id="qtx" style="padding:10px 14px;border-radius:10px;border:1px solid #CBD5E1;background:#fff;color:#16243F;font-weight:600">Reset app and reload</button></div>';
+document.body.appendChild(d);
+var scripts=[].slice.call(document.scripts).map(function(s){return s.src?s.src.split('/').pop():'inline'}).join(', ');
+document.getElementById('qtd').textContent=(E.length?E.join('\n'):'No JavaScript error was reported.')+'\n\nBrowser: '+navigator.userAgent+'\nURL: '+location.href+'\nScripts: '+scripts+'\nService worker: '+('serviceWorker' in navigator?(navigator.serviceWorker.controller?'active':'none'):'unsupported');
+document.getElementById('qtr').onclick=function(){location.reload()};
+document.getElementById('qtx').onclick=function(){var p=[];if('serviceWorker' in navigator)p.push(navigator.serviceWorker.getRegistrations().then(function(rs){return Promise.all(rs.map(function(r){return r.unregister()}))}));if(window.caches)p.push(caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k)}))}));Promise.all(p).then(function(){location.reload()},function(){location.reload()})};
+},7000)})();</script></body>
 </html>
