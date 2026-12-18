@@ -1,0 +1,1 @@
+import{c as e,i as t}from"./createLucideIcon-1Wddcwu8.js";var n=e(t(),1);function r(){let[e,t]=(0,n.useState)(null);return(0,n.useEffect)(()=>(t(document.getElementById(`qt-header-slot`)),()=>t(null)),[]),e}export{r as t};
