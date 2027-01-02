@@ -7,13 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     environment: { name: github-pages }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: "${{ vars.SITE }}", ssh-key: "${{ secrets.SITE_KEY }}", path: site, persist-credentials: false }
-      - run: rm -rf site/.git
+      - run: tar --dereference --hard-dereference --exclude=.git -cf "$RUNNER_TEMP/artifact.tar" -C site . # quiet on purpose: this log is public
       - id: pack
-        uses: actions/upload-pages-artifact@v3
-        with: { path: site, retention-days: 1 }
-      - uses: actions/deploy-pages@v4
-      - if: always()
+        uses: actions/upload-artifact@v7
+        with: { name: github-pages, path: "${{ runner.temp }}/artifact.tar", retention-days: 1, if-no-files-found: error }
+      - run: sleep 8
+      - uses: actions/deploy-pages@v5
+      - if: always() && steps.pack.outputs.artifact-id
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/${{ steps.pack.outputs.artifact_id }}"
+        run: gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/${{ steps.pack.outputs.artifact-id }}" --silent
